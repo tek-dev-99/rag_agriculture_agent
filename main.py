@@ -10,5 +10,3 @@ response = chain.invoke({
     "context": context,
 })
 print(response)
-# if __name__ == "__main__":
-#     main()

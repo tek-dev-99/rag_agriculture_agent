@@ -37,41 +37,6 @@ if not db_exists:
         ).strip()
 
 
-        # Rich metadata so you can filter later
-        # metadata = {
-        #     "source": val(row, "source"),
-        #     "crop": val(row, "crop"),
-        #     "growth_stage": val(row, "growth_stage"),
-        #     "topic": val(row, "topic"),
-        #     "soil_type": val(row, "soil_type"),
-        #     "season": val(row, "season"),
-        #     "region": val(row, "region"),
-        #     "language": val(row, "language"),
-        #     "date_valid_from": val(row, "date_valid_from"),
-        #     "date_valid_to": val(row, "date_valid_to"),
-        #     "water_mm": val(row, "water_mm"),
-        #     "urea_kg_ha": val(row, "urea_kg_ha"),
-        #     "npk_ratio": val(row, "npk_ratio"),
-        # }
-
-
-#         metadata = {
-#     "source": row["source"],
-#     "crop": row["crop"],
-#     "growth_stage": row["growth_stage"],
-#     "topic": row["topic"],
-#     "soil_type": row["soil_type"],
-#     "season": row["season"],
-#     "region": row["region"],
-#     "language": row["language"],
-#     "date_valid_from": row["date_valid_from"],
-#     "date_valid_to": row["date_valid_to"],
-#     "water_mm": row["water_mm"],
-#     "urea_kg_ha": row["urea_kg_ha"],
-#     "npk_ratio": row["npk_ratio"],
-# }
-
-
         documents.append(Document(page_content=agriData, metadata={"Agriculture": "agriData"}))
         ids.append(str(index))
 
@@ -85,9 +50,3 @@ retriever = vectorstore.as_retriever(
     search_kwargs={"k": 15},
 )
 
-
-# question = 'What is the capitla of France?'
-
-# result = retriever.invoke(question)
-
-# print(result)
