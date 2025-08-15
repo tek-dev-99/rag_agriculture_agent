@@ -1,0 +1,6 @@
+content,crop,growth_stage,topic,soil_type,season,region,water_mm,urea_kg_ha,npk_ratio
+"Apply 50 kg urea per hectare during wheat tillering stage for best yield",Wheat,Tillering,Fertilizer,Loamy,Rabi,North,40,50,"2:1:1"
+"Paddy needs 60 mm water weekly during kharif season for optimal growth",Paddy,Vegetative,Irrigation,Clay,Kharif,East,60,0,"1:2:1"
+"Spray neem oil to control aphids on mustard at early flowering stage",Mustard,Flowering,Pest Control,Sandy,Rabi,West,20,0,"1:1:1"
+"Apply compost and maintain 45 mm water for maize during vegetative stage",Maize,Vegetative,Soil Health,Loamy,Kharif,Central,45,20,"2:2:1"
+"Tomato plants in summer need drip irrigation and balanced NPK fertilizer for fruit set",Tomato,Fruiting,Irrigation,Sandy Loam,Summer,South,30,25,"1:1:2"
